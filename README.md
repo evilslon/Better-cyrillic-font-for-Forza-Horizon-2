@@ -85,6 +85,13 @@ Mount\mediaoverride\ui\Fonts\
 После удаления игра должна снова использовать оригинальный `verdana.vfont` из `Fonts.zip`.
 
 
+## 7. Фикс отображения буквы «ё» в игре
+
+Также я создал небольшой патч шрифтов игры, позволяющий корректно отображать буквы «Ё» и «ё» в игре, в том числе и с этим улучшенным шрифтом. Подробнее по ссылке ниже:
+
+**[Forza Horizon 2 — исправление букв «Ё» и «ё»](https://github.com/evilslon/Forza-Horizon-2-Cyrillic-Yo-Fix)**
+
+
 ## Примечания и источники
 
 - FH2 Mods — сведения о FH2 Extra Options и параметре `EnableMediaOverrides`: https://github.com/conner-mcvay/fh2-mods
